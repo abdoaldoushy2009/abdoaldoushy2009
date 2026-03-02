@@ -1,6 +1,6 @@
  ## 💫 About Me
 
-👋 Hey there, I'm Abdalrahman Aldoushy!<br>🚀 Aspiring Developer | Cybersecurity Enthusiast | AI Learner<br><br>
+👋 Hey there, I'm Abdalrahman Aldoushy!<br>🚀 Aspiring Developer | Micro Controlar Enthusiast | AI Learner<br><br>
 
 👨‍💻 **About Me**<br>
 🎂 I'm 15 years old <br>
@@ -12,8 +12,8 @@
 
 ## 🚀 Skills & Technologies
 
-🔹 **Programming Languages:** Python 🐍 | JavaScript ⚡ | Bash 🖥️<br>
-🔹 **Cybersecurity:** Linux Security 🛡️ | Networking 🌐 | Ethical Hacking 🔐<br>
+🔹 **Programming Languages:** Python 🐍 | JavaScript ⚡ | C++🖥️<br>
+🔹 **Micro controlar🛡️ | Networking 🌐 | Ethical Hacking 🔐<br>
 🔹 **Development Tools:** Git 🌀 | GitHub 🏆 | Docker 🐳 | VS Code 💻<br>
 🔹 **AI & ML:** Machine Learning 🤖 | Deep Learning 🧠<br><br>
 
