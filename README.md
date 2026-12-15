@@ -3,7 +3,7 @@
 👋 Hey there, I'm Abdalrahman Aldoushy!<br>🚀 Aspiring Developer | Microcontroller Enthusiast | AI Learner<br><br>
 
 👨‍💻 **About Me**<br>
-🎂 I'm 19 years old<br>
+🎂 I'm 17 years old<br>
 🇪🇬 I'm from Assiut, Egypt<br>
 🎓 Student at Assiut Governmental Distinguished Language School<br>
 🔥 Passionate about Cybersecurity, AI, and Software Development<br>
