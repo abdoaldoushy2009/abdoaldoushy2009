@@ -1,19 +1,21 @@
- ## 💫 About Me
+## 💫 About Me
 
-👋 Hey there, I'm Abdalrahman Aldoushy!<br>🚀 Aspiring Developer | Micro Controlar Enthusiast | AI Learner<br><br>
+👋 Hey there, I'm Abdalrahman Aldoushy!<br>🚀 Aspiring Developer | Microcontroller Enthusiast | AI Learner<br><br>
 
 👨‍💻 **About Me**<br>
-🎂 I'm 17 years old <br>
-🇪🇬 I'm from Egypt <br>
-🎓 Student at Assiut Covernmental Language School<br>
+🎂 I'm 19 years old<br>
+🇪🇬 I'm from Assiut, Egypt<br>
+🎓 Student at Assiut Governmental Distinguished Language School<br>
 🔥 Passionate about Cybersecurity, AI, and Software Development<br>
 🏆 Constantly improving my skills in Python, JavaScript, and Linux<br>
 🎯 Open to collaborating on innovative projects and contributing to open-source<br><br>
 
+🌐 Portfolio: [abdoaldoushy2009.github.io/portfolio](https://abdoaldoushy2009.github.io/portfolio/)<br><br>
+
 ## 🚀 Skills & Technologies
 
-🔹 **Programming Languages:** Python 🐍 | JavaScript ⚡ | C++🖥️<br>
-🔹 **Micro controlar🛡️ | Networking 🌐 | Ethical Hacking 🔐<br>
+🔹 **Programming Languages:** Python 🐍 | JavaScript ⚡ | C++ 🖥️<br>
+🔹 **Hardware & Security:** Microcontrollers 🛡️ | Networking 🌐 | Ethical Hacking 🔐<br>
 🔹 **Development Tools:** Git 🌀 | GitHub 🏆 | Docker 🐳 | VS Code 💻<br>
 🔹 **AI & ML:** Machine Learning 🤖 | Deep Learning 🧠<br><br>
 
@@ -31,20 +33,20 @@
 ## 📫 Connect With Me
 
 <p align="center">
-  <a href="https://facebook.com/abdoaldoushy" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-%231877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
+  <a href="https://abdoaldoushy2009.github.io/portfolio/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-24292F?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/>
+  </a>
+  <a href="https://www.linkedin.com/in/abdalrahman-aldoushy-5b1a47333" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/abdoaldoushy2009" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
   <a href="https://instagram.com/abdo_aldoushy" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
-  <a href="https://linkedin.com/in/abdoaldoushy" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://pinterest.com/abdoaldoushy" target="_blank">
-    <img src="https://img.shields.io/badge/Pinterest-%23E60023?style=for-the-badge&logo=pinterest&logoColor=white" alt="Pinterest"/>
-  </a>
-  <a href="https://tiktok.com/@abdoaldoushy" target="_blank">
-    <img src="https://img.shields.io/badge/TikTok-%23000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
+  <a href="https://www.facebook.com/profile.php?id=61555070887406" target="_blank">
+    <img src="https://img.shields.io/badge/Facebook-%231877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
   </a>
   <a href="mailto:abdoaldoushy@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
@@ -56,10 +58,6 @@
 ## 💰 Support Me
 
 <div align="center">
-  <a href="https://buymeacoffee.com/abdo_aldoushy" target="_blank">
-    <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me A Coffee"/>
-  </a>
-  <br>
   <a href="https://ko-fi.com/abdo_aldoushy" target="_blank">
     <img src="https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-Fi"/>
   </a>
@@ -71,6 +69,3 @@
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
-
-
-
